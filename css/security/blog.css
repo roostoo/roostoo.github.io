@@ -135,6 +135,9 @@
   --cover-position: center top;
 }
 
+.blog-cover-honest-note {
+  --cover-image: url("/assets/blog/honest-note-to-users.jpg");
+}
 
 .blog-card-body {
   display: flex;
@@ -328,6 +331,7 @@
     repeating-linear-gradient(90deg, transparent 0, transparent 31px, rgba(255, 255, 255, 0.05) 32px);
   background-position: var(--cover-position, center);
   background-size: cover;
+  background-repeat: no-repeat;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 18px;
 }
@@ -366,6 +370,19 @@
 .article-body li {
   margin-bottom: 0.75rem;
   padding-left: 0.35rem;
+}
+
+.article-body ul {
+  list-style: disc;
+}
+
+.article-body ol {
+  list-style: decimal;
+}
+
+.article-body li > ul {
+  list-style: circle;
+  margin: 0.75rem 0 0;
 }
 
 .article-body li::marker {
